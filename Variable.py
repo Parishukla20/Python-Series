@@ -14,4 +14,17 @@ print(type(age)) #int
 print(type(name_)) #string
 print(type(PI)) #float
 print(type(IsAbove_18)) #boolean
-print(type(num))
+print(type(num)) #none
+
+
+'''
+
+This
+is a
+multiline
+comment
+
+'''
+
+full_name = "PARI SHUKLA"  #use snake_case in python acc to style guide
+print(full_name)
